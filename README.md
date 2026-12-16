@@ -7,7 +7,9 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 
 | Document | Release | Files |
 |---|---|---|
-| Power distribution cabling diagram 12 and 120V | Release 1, December 2026 | [PDF](Power%20distribution%20cabling%20diagram%2012%20and%20120V.pdf) · [JPG](Power%20distribution%20cabling%20diagram%2012%20and%20120V.jpg) |
+| Power distribution cabling diagram 12 and 120V | Release 2, December 2026 | [PDF](Power%20distribution%20cabling%20diagram%2012%20and%20120V.pdf) · [JPG](Power%20distribution%20cabling%20diagram%2012%20and%20120V.jpg) |
+| Main panel wiring 12V DC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%2012V%20DC.pdf) · [JPG](Main%20panel%20wiring%2012V%20DC.jpg) |
+| Main panel wiring 110V AC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%20110V%20AC.pdf) · [JPG](Main%20panel%20wiring%20110V%20AC.jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -17,10 +19,23 @@ It is drawn on an 11x17 in sheet (tabloid, landscape).
 - It is a schematic: the stern is on the left, the bow on the right, and the port side is up.
 - Loads are drawn where they are on the boat. Cables run in bundles that follow the hull.
 - The colour of each cable shows its wire gauge and how many wires it has. Black is Cat5 (data).
-- Each port on the panel is named. Breakers and switches will be shown in a separate panel diagram.
+- Each port on the panel is named. Breakers and switches are in the two main panel diagrams below.
+- Release 2 adds two small fuse boxes away from the panel: one in the head (toilet, holding tank gauge,
+  shower controller) and one in the V-berth cabinet (12V outlet, water fill controller, air control).
+
+### Main panel wiring 12V DC
+
+The inside of the main panel on the 12V side: the breakers seen from the front, the terminal blocks and
+negative bars on the back wall, and every wire between them, numbered. Load cables leave the blocks upward.
+
+### Main panel wiring 110V AC
+
+The 110V side of the same panel: the shore/inverter selector, the 30A main breaker, the breaker groups,
+the line, neutral and ground bars, and a wire list. Wire numbers on this side start with H (H1 to H17).
+
+Both panel diagrams are 11x17 in sheets. Wire routes are drawn for clarity, not their real paths.
 
 ## Coming later
 
-- Main panel diagram (breakers and switches)
 - Navigation instruments
 - Comfort automation
