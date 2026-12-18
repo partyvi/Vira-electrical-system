@@ -11,8 +11,8 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Main panel wiring 12V DC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%2012V%20DC.pdf) · [JPG](Main%20panel%20wiring%2012V%20DC.jpg) |
 | Main panel wiring 110V AC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%20110V%20AC.pdf) · [JPG](Main%20panel%20wiring%20110V%20AC.jpg) |
 | Nav table wiring | Release 1, December 2026 | [PDF](Nav%20table%20wiring.pdf) · [JPG](Nav%20table%20wiring.jpg) |
-| Electronics and automation (callouts) | Release 1, December 2026 | [PDF](Electronics%20and%20automation%20(callouts).pdf) · [JPG](Electronics%20and%20automation%20(callouts).jpg) |
-| Electronics and automation (numbered list) | Release 1, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
+| Electronics and automation (callouts) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(callouts).pdf) · [JPG](Electronics%20and%20automation%20(callouts).jpg) |
+| Electronics and automation (numbered list) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -63,6 +63,8 @@ stern to the bow. There are two versions of the same sheet:
 - **numbered list:** the names are in a list below the boat
 
 The boat layout is redrawn from the Irwin Citation 34 accommodation plan and is not to scale. It is an 11x17 in sheet.
+Release 2 adds the navigation receivers: the Maiana AIS/GPS and the main GPS on the stern, and the spare GPS
+inside by the nav table.
 
 ## Coming later
 
