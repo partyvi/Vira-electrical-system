@@ -11,6 +11,8 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Main panel wiring 12V DC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%2012V%20DC.pdf) · [JPG](Main%20panel%20wiring%2012V%20DC.jpg) |
 | Main panel wiring 110V AC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%20110V%20AC.pdf) · [JPG](Main%20panel%20wiring%20110V%20AC.jpg) |
 | Nav table wiring | Release 1, December 2026 | [PDF](Nav%20table%20wiring.pdf) · [JPG](Nav%20table%20wiring.jpg) |
+| Electronics and automation (callouts) | Release 1, December 2026 | [PDF](Electronics%20and%20automation%20(callouts).pdf) · [JPG](Electronics%20and%20automation%20(callouts).jpg) |
+| Electronics and automation (numbered list) | Release 1, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -50,6 +52,17 @@ Everything at the nav table, fed by the NAV DESK cable from the main panel:
 
 Orange wires are switched +12V, black are ground, blue Ethernet, violet USB and green HDMI.
 The red dashed line separates what is inside the nav table from what is outside it. It is an 11x17 in sheet.
+
+### Electronics and automation
+
+Where each electronics and automation module is installed on the boat, on a top view of the accommodation plan.
+Red modules are designed, built and installed; blue ones are planned. Each module has a number, counted from the
+stern to the bow. There are two versions of the same sheet:
+
+- **callouts:** each number is linked to its name by a thin line
+- **numbered list:** the names are in a list below the boat
+
+The boat layout is redrawn from the Irwin Citation 34 accommodation plan and is not to scale. It is an 11x17 in sheet.
 
 ## Coming later
 
