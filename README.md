@@ -10,6 +10,7 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Power distribution cabling diagram 12 and 120V | Release 2, December 2026 | [PDF](Power%20distribution%20cabling%20diagram%2012%20and%20120V.pdf) · [JPG](Power%20distribution%20cabling%20diagram%2012%20and%20120V.jpg) |
 | Main panel wiring 12V DC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%2012V%20DC.pdf) · [JPG](Main%20panel%20wiring%2012V%20DC.jpg) |
 | Main panel wiring 110V AC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%20110V%20AC.pdf) · [JPG](Main%20panel%20wiring%20110V%20AC.jpg) |
+| Nav table wiring | Release 1, December 2026 | [PDF](Nav%20table%20wiring.pdf) · [JPG](Nav%20table%20wiring.jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -35,7 +36,21 @@ the line, neutral and ground bars, and a wire list. Wire numbers on this side st
 
 Both panel diagrams are 11x17 in sheets. Wire routes are drawn for clarity, not their real paths.
 
+### Nav table wiring
+
+Everything at the nav table, fed by the NAV DESK cable from the main panel:
+
+- the 12-fuse box (F1 to F12) with its negative bar
+- the switch panel and its wires (W1 to W24)
+- the load terminal block (A1 to A8)
+- the open plotter computer and its ports
+- the MikroTik router, the PoE injector and the LTE modem
+- the radar, the displays, the gauges, the lights and the 12V outlet
+- the main GPS and the Maiana AIS outside the table
+
+Orange wires are switched +12V, black are ground, blue Ethernet, violet USB and green HDMI.
+The red dashed line separates what is inside the nav table from what is outside it. It is an 11x17 in sheet.
+
 ## Coming later
 
-- Navigation instruments
 - Comfort automation
