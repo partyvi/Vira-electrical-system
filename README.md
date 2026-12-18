@@ -13,6 +13,7 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Nav table wiring | Release 1, December 2026 | [PDF](Nav%20table%20wiring.pdf) · [JPG](Nav%20table%20wiring.jpg) |
 | Electronics and automation (callouts) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(callouts).pdf) · [JPG](Electronics%20and%20automation%20(callouts).jpg) |
 | Electronics and automation (numbered list) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
+| RasPiHub2 functional diagram | Release 1, December 2026 | [PDF](RasPiHub2%20functional%20diagram.pdf) · [JPG](RasPiHub2%20functional%20diagram.jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -65,6 +66,20 @@ stern to the bow. There are two versions of the same sheet:
 The boat layout is redrawn from the Irwin Citation 34 accommodation plan and is not to scale. It is an 11x17 in sheet.
 Release 2 adds the navigation receivers: the Maiana AIS/GPS and the main GPS on the stern, and the spare GPS
 inside by the nav table.
+
+### RasPiHub2 functional diagram
+
+The RasPiHub2 is the carrier board inside the open plotter computer at the nav table. It sits under a Raspberry Pi 5
+and turns the boat's 12 V into protected power for the Pi, a USB hub and the instruments. This sheet shows how it works:
+
+- the Raspberry Pi 5 at the top, with the header pin and UART number of every connection
+- power distribution on the left: input protection, the buck converters and the power on/off logic
+- every board connector and every port on the clear box as its own box, with its own line
+- the galvanic isolation band: digital isolators and the NMEA optocouplers
+- the two USB hubs: one feeds four box ports, the other serves devices inside the box
+- the HDMI splitter that sends the Pi's picture to both displays
+
+Items marked * are read from the schematic and still to be confirmed. It is a large sheet; the PDF zooms best.
 
 ## Coming later
 
