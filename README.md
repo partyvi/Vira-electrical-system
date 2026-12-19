@@ -14,6 +14,7 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Electronics and automation (callouts) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(callouts).pdf) · [JPG](Electronics%20and%20automation%20(callouts).jpg) |
 | Electronics and automation (numbered list) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
 | RasPiHub2 functional diagram | Release 1, December 2026 | [PDF](RasPiHub2%20functional%20diagram.pdf) · [JPG](RasPiHub2%20functional%20diagram.jpg) |
+| Vira network level 1 physical devices | Release 1, December 2026 | [PDF](Vira%20network%20level%201%20physical%20devices.pdf) · [JPG](Vira%20network%20level%201%20physical%20devices.jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -80,6 +81,20 @@ and turns the boat's 12 V into protected power for the Pi, a USB hub and the ins
 - the HDMI splitter that sends the Pi's picture to both displays
 
 Items marked * are read from the schematic and still to be confirmed. It is a large sheet; the PDF zooms best.
+
+### Vira network level 1 physical devices
+
+Every networked device on the boat, drawn where it is installed, with the physical link that joins it to the rest:
+
+- two hubs carry everything: the open plotter computer (Signal K, pypilot) takes every cable, the displays and
+  Bluetooth LE from the battery monitors; the MikroTik router takes Ethernet and WiFi and reaches the internet
+  through the LTE modem
+- each link names its medium and port: UART number, USB, HDMI, router ETH port, WiFi with its TCP or MQTT port, BLE
+- the line style shows the link type; the key is at the top
+- tables beside the instruments and controllers list the values or NMEA sentences each one publishes
+- screenshots show the three NavPod screens, a radar image frame and the two camera views
+
+Internal addresses are on the 10.10.x network. It is a large sheet; the PDF zooms best.
 
 ## Coming later
 
