@@ -15,6 +15,7 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 | Electronics and automation (numbered list) | Release 2, December 2026 | [PDF](Electronics%20and%20automation%20(numbered%20list).pdf) · [JPG](Electronics%20and%20automation%20(numbered%20list).jpg) |
 | RasPiHub2 functional diagram | Release 1, December 2026 | [PDF](RasPiHub2%20functional%20diagram.pdf) · [JPG](RasPiHub2%20functional%20diagram.jpg) |
 | Vira network level 1 physical devices | Release 1, December 2026 | [PDF](Vira%20network%20level%201%20physical%20devices.pdf) · [JPG](Vira%20network%20level%201%20physical%20devices.jpg) |
+| Vira network level 2 logical data flow | Release 1, December 2026 | [PDF](Vira%20network%20level%202%20logical%20data%20flow.pdf) · [JPG](Vira%20network%20level%202%20logical%20data%20flow.jpg) |
 
 ### Power distribution cabling diagram 12 and 120V
 
@@ -95,6 +96,22 @@ Every networked device on the boat, drawn where it is installed, with the physic
 - screenshots show the three NavPod screens, a radar image frame and the two camera views
 
 Internal addresses are on the 10.10.x network. It is a large sheet; the PDF zooms best.
+
+### Vira network level 2 logical data flow
+
+How data moves between the programs on the boat, from each sensor to the screens that show it.
+It is drawn on an 11x17 in sheet (tabloid, landscape).
+
+- the open plotter computer is drawn with the programs it runs: Signal K with its providers and plugins,
+  pypilot, OpenCPN, openplotter-maiana, Mosquitto MQTT and the apps used on it
+- colour shows the kind of data (navigation, autopilot, batteries, engine, anchor, refrigerator), the same from
+  the sensor, through its port, into Signal K
+- bright yellow square boxes are TCP server ports; every TCP arrow starts at the client and ends at the port
+- bright turquoise boxes are the apps people look at; navpod_manager on the NavPod starts and watches the others
+- tables list each device's values with the Signal K path they land on
+- the Halo20 radar box gives its UDP multicast groups; screenshots show the NavPod screens
+
+Internal addresses are on the 10.10.x network. The PDF zooms best for the small text.
 
 ## Coming later
 
