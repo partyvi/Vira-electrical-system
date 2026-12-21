@@ -115,6 +115,11 @@ It is drawn on an 11x17 in sheet (tabloid, landscape).
 
 Internal addresses are on the 10.10.x network. The PDF zooms best for the small text.
 
+## Pictures
+
+The `pictures` folder holds pictures for the blog story about how the system was planned:
+the first cabling diagram (April 2023) and the harness plan for the starboard side.
+
 ## Coming later
 
 - Comfort automation
