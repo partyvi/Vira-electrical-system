@@ -7,7 +7,7 @@ The work is shared for other Irwin owners and DIY sailors. The build story is at
 
 | Document | Release | Files |
 |---|---|---|
-| Power distribution cabling diagram 12 and 120V | Release 2, December 2026 | [PDF](Power%20distribution%20cabling%20diagram%2012%20and%20120V.pdf) · [JPG](Power%20distribution%20cabling%20diagram%2012%20and%20120V.jpg) |
+| Power distribution cabling diagram 12 and 120V | Release 3, December 2026 | [PDF](Power%20distribution%20cabling%20diagram%2012%20and%20120V.pdf) · [JPG](Power%20distribution%20cabling%20diagram%2012%20and%20120V.jpg) |
 | Main panel wiring 12V DC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%2012V%20DC.pdf) · [JPG](Main%20panel%20wiring%2012V%20DC.jpg) |
 | Main panel wiring 110V AC | Release 1, December 2026 | [PDF](Main%20panel%20wiring%20110V%20AC.pdf) · [JPG](Main%20panel%20wiring%20110V%20AC.jpg) |
 | Nav table wiring | Release 1, December 2026 | [PDF](Nav%20table%20wiring.pdf) · [JPG](Nav%20table%20wiring.jpg) |
@@ -28,6 +28,8 @@ It is drawn on an 11x17 in sheet (tabloid, landscape).
 - Each port on the panel is named. Breakers and switches are in the two main panel diagrams below.
 - Release 2 adds two small fuse boxes away from the panel: one in the head (toilet, holding tank gauge,
   shower controller) and one in the V-berth cabinet (12V outlet, water fill controller, air control).
+- Release 3 corrects three circuits: the nav desk and autopilot cables are AWG 10 (on 30A breakers),
+  and the toilet fuse in the head is 10A.
 
 ### Main panel wiring 12V DC
 
